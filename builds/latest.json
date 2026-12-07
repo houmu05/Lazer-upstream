@@ -2,10 +2,10 @@
   "upstream": {
     "repo": "Sunrise-codes/Lazer",
     "ref": "nextgen",
-    "sha": "f2f393b35298e7193ffdf887c6634c8d3e84e4bb",
+    "sha": "1f2a1ca425b607a9890efef62d4641fa29162c7e",
     "version": "2.1.300"
   },
-  "built_at": "2026-12-06T20:29:28Z",
+  "built_at": "2026-12-07T07:54:37Z",
   "all_success": true,
   "status": {
     "windows": "success",
@@ -15,12 +15,12 @@
     "android": "success"
   },
   "release": {
-    "tag": "upstream-2.1.300-f2f393b",
-    "url": "https://github.com/houmu05/Lazer-upstream/releases/tag/upstream-2.1.300-f2f393b"
+    "tag": "upstream-2.1.300-1f2a1ca",
+    "url": "https://github.com/houmu05/Lazer-upstream/releases/tag/upstream-2.1.300-1f2a1ca"
   },
   "workflow_run": {
-    "id": "47696672183",
-    "url": "https://github.com/houmu05/Lazer-upstream/actions/runs/47696672183"
+    "id": "47774016490",
+    "url": "https://github.com/houmu05/Lazer-upstream/actions/runs/47774016490"
   },
   "artifacts": [
     {
@@ -42,56 +42,63 @@
       "platform": "linux",
       "arch": "aarch64",
       "kind": "package",
-      "size_bytes": 44184192
+      "size_bytes": 44185656
     },
     {
       "name": "Lazer-2.1.300-Linux-aarch64.rpm",
       "platform": "linux",
       "arch": "aarch64",
       "kind": "package",
-      "size_bytes": 47879625
+      "size_bytes": 47879965
     },
     {
       "name": "Lazer-2.1.300-Linux-x86_64.AppImage",
       "platform": "linux",
       "arch": "x86_64",
       "kind": "package",
-      "size_bytes": 189233656
+      "size_bytes": 189237752
     },
     {
       "name": "Lazer-2.1.300-Linux-x86_64.deb",
       "platform": "linux",
       "arch": "x86_64",
       "kind": "package",
-      "size_bytes": 45766496
+      "size_bytes": 45772160
     },
     {
       "name": "Lazer-2.1.300-Linux-x86_64.rpm",
       "platform": "linux",
       "arch": "x86_64",
       "kind": "package",
-      "size_bytes": 49492413
+      "size_bytes": 49493433
     },
     {
       "name": "Lazer-2.1.300-Windows-x86_64-Setup.exe",
       "platform": "windows",
       "arch": "x86_64",
       "kind": "installer",
-      "size_bytes": 53923666
+      "size_bytes": 53925410
     },
     {
       "name": "Lazer-2.1.300-Windows-x86_64.zip",
       "platform": "windows",
       "arch": "x86_64",
       "kind": "portable",
-      "size_bytes": 66842963
+      "size_bytes": 66844422
     },
     {
       "name": "Lazer-2.1.300-iOS-aarch64.ipa",
       "platform": "ios",
       "arch": "aarch64",
       "kind": "ipa",
-      "size_bytes": 55323422
+      "size_bytes": 55331916
+    },
+    {
+      "name": "Lazer-2.1.300-macOS-aarch64.zip",
+      "platform": "macos",
+      "arch": "aarch64",
+      "kind": "app",
+      "size_bytes": 69947237
     }
   ]
 }
