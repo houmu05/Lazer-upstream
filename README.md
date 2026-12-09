@@ -1,6 +1,7 @@
+> **已归档（2026-12-09）**：本项目已停止自动构建。上游 [Sunrise-codes/Lazer](https://github.com/Sunrise-codes/Lazer) 现已自行发布 [v2.1.300](https://github.com/Sunrise-codes/Lazer/releases/tag/v2.1.300)，请优先使用上游 Release。本仓库只保留历史构建产物，不再更新，仓库已设为只读存档。
 # 一个 Lazer 的上游自动构建项目
 
-把 [Sunrise-codes/Lazer](https://github.com/Sunrise-codes/Lazer) 的最新源码交给 GitHub Actions 编译，产物发布到本仓库 [houmu05/Lazer](https://github.com/houmu05/Lazer) 的 Releases。
+把 [Sunrise-codes/Lazer](https://github.com/Sunrise-codes/Lazer) 的最新源码交给 GitHub Actions 编译，产物发布到本仓库 [houmu05/Lazer-upstream](https://github.com/houmu05/Lazer-upstream) 的 Releases。
 
 # 为什么有这个项目
 
@@ -70,7 +71,7 @@ packaging/windows/Lazer.iss
 ### 方式一：手动（推荐）
 
 ```powershell
-git clone https://github.com/houmu05/Lazer.git
+git clone https://github.com/houmu05/Lazer-upstream.git
 cd Lazer
 
 # 把本目录下的两个文件按同样的相对路径复制进去
@@ -89,8 +90,8 @@ git push
 ### 方式二：脚本
 
 ```powershell
-./install.ps1                 # 默认安装到 houmu05/Lazer
-./install.ps1 -Repo houmu05/Lazer -NoPush   # 只改本地，不推送
+./install.ps1                 # 默认安装到 houmu05/Lazer-upstream
+./install.ps1 -Repo houmu05/Lazer-upstream -NoPush   # 只改本地，不推送
 ```
 
 脚本会临时 clone 仓库、复制文件、提交并推送。推送时会走 Git 凭据管理器；没有登录过会弹出 GitHub 登录。
